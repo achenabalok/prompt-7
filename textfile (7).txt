@@ -1,0 +1,42 @@
+{
+  "image_generation_schema": {
+    "meta_data": {
+      "style": "High-End Fashion Photography",
+      "quality_preset": "Ultra Realistic HDR",
+      "resolution": "8K UHD",
+      "aspect_ratio": "9:16 (Vertical/Long)"
+    },
+    "prompt_components": {
+      "subject_description": {
+        "demographics": "Young Asian woman, slender elegant figure, model physique",
+        "hair": "Long wavy light brown hair, loose and flowing",
+        "expression": "Soft, candid, focused expression, looking slightly to the side",
+        "action": "Raising hands to adjust an earring on the left ear"
+      },
+      "outfit_details": {
+        "dress": "Floor-length chiffon maxi dress, floral pattern in shades of dusty pink and lavender purple, halter neck, ruffled detailing, high thigh slit revealing left leg",
+        "shoes": "White pointed-toe stiletto heels with pearl ankle straps",
+        "accessories": "Minimalist gold bracelet, earrings"
+      },
+      "environment_staging": {
+        "setting": "Bright luxury interior room, wooden flooring",
+        "key_elements": [
+          "Large floor-to-ceiling window on the left with sheer white curtains",
+          "Large ornate white vintage-style floor mirror leaning against the wall on the right",
+          "Reflection of the subject's back view visible in the mirror"
+        ]
+      },
+      "lighting_atmosphere": {
+        "source": "Natural window light diffusing from the left",
+        "quality": "Soft, ethereal, bright, high-key lighting",
+        "shadows": "Soft directional shadows on the floor"
+      },
+      "technical_modifiers": {
+        "camera": "Shot on 85mm lens, f/1.8 aperture for slight depth of field",
+        "visuals": "8k resolution, UHD, HDR, hyper-realistic, sharp focus, ray tracing, volumetric lighting, photorealistic texture"
+      }
+    },
+    "full_prompt_string": "Ultra-realistic 8k full body shot of a beautiful young Asian woman standing in a sunlit room, wearing a long flowing pink and purple floral chiffon dress with a high slit and ruffles, wearing white pearl heels. She is adjusting her earring, candid pose. To her right is a large ornate white floor mirror reflecting her back. To her left is a large window with sheer white curtains. Soft natural daylight, wooden floors, high fashion photography, sharp details, cinematic lighting, HDR, UHD, vertical aspect ratio.",
+    "negative_prompt": "text, watermark, low quality, blurry, distorted features, bad anatomy, missing limbs, extra limbs, dull lighting, cartoon, illustration, painting, dark, grainy, noise, low resolution"
+  }
+}
